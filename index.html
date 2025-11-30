@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="./assets/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        
+        <div class="sidebar">
+            
+            <div class="nav">
+                <div class="nav-options">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-options">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+
+            <div class="library">
+                <div class="options">
+                    <div class="lib-option nav-options">
+                        <img src="./assets/library_icon.png" alt="library_icon">
+                        <a href="#">Your library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="lib-boxes">
+                    <p class="lib-p1">Create your first playlist</p>
+                    <p class="lib-p2">it's easy we'll help you</p>
+                    <button class="badge">Create playlist</button>
+                </div>
+
+                <div class="lib2-boxes">
+                    <p class="lib-p1">Lets find some podcast to follow</p>
+                    <p class="lib-p2">We'll keep you updated on new episodes</p>
+                    <button class="badge2">Browse podcasts</button>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                    <img src="./assets/backward_icon.png">
+                    <img src="./assets/forward_icon.png" class="hide">
+                </div> 
+
+                <div class="sticky-nav-options">
+                    <button class="badge hide">Explore premium</button>
+                    <button class="badge dark-inside"><i class="fa-solid fa-circle-down" style="margin-right: 5px;"></i> Install app</button>
+                    <i class="fa-solid fa-user" class="iicon-top"></i>
+                </div>
+            </div>
+
+            <h2>Recently Played</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="./assets/card1img.jpeg" class="card-img">
+                    <p class="card-titlle">Top 50-Global</p> 
+                    <p class="card-info">Your daily updates of the most played tracks...</p>
+                </div>
+            </div>
+            
+            <h2>Trending now near you</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="./assets/Arz-Kiya-Hai-Coke-Studio-Bharat-Hindi-2025-20250818054005-500x500 (1).webp" class="card-img">
+                    <p class="card-titlle">Arz-Kiya-Hai</p> 
+                    <p class="card-info"><i class="fa-solid fa-play"></i>Coke-Studio-Bharat-Hindi-2025...</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/unnamed (1).png" class="card-img">
+                    <p class="card-titlle card-titlle1">Gaurab-ki-Adhuri-kahani</p> 
+                    <p class="card-info"><i class="fa-solid fa-play"></i>A raw, unfinished tale of love and loss...</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/Saiyaara-From-Saiyaara-Hindi-2025-20250610140355-500x500.webp" class="card-img">
+                    <p class="card-titlle">Saiyaara (From "Saiyaara")</p> 
+                    <p class="card-info"><i class="fa-solid fa-play"></i> Music video • Tanishk Bagchi, Fahee..</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/finally-a-good-album-cover-art-in-hindi-cinema-v0-lkuen460fp8f1.webp" class="card-img">
+                    <p class="card-titlle">Zamaana Lage</p> 
+                    <p class="card-info"><i class="fa-solid fa-play"></i>Pritam, Arijit Singh, Shashwat Singh, Qai....</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/the-bads-of-bollywood-trailer-when-and-where-to-watch-aryan-khans-directorial-debut-series-20250908173935-1206.webp" class="card-img">
+                    <p class="card-titlle">Who's Your Daddy</p> 
+                    <p class="card-info"><i class="fa-solid fa-play"></i>Raja Kumari, Ujwal Gupta, Dev Singh..</p>
+                </div> 
+            </div>
+            
+            <h2>Featured  Charts</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="./assets/card5img.jpeg" class="card-img">
+                    <p class="card-titlle">Top Songs-Global</p> 
+                    <p class="card-info">Your daily updates of the most played tracks...</p>
+                </div>
+                <div class="card">
+                    <img src="./assets/card6img.jpeg" class="card-img">
+                    <p class="card-titlle">Top Songs-India</p> 
+                    <p class="card-info">Your daily updates of the most played tracks...</p>
+                </div>
+
+                 <div class="card">
+                    <img src="./assets/card1img.jpeg" class="card-img">
+                    <p class="card-titlle">Top 50-Global</p> 
+                    <p class="card-info">Your daily updates of the most played tracks...</p>
+                </div>
+            </div>
+            
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div>
+        </div>
+    <div class="music-player">
+
+        
+         <div class="album"> 
+                <div class="album-art "><img src="./assets/Choo-Lo.webp" class="Choo-Lo"></div>
+                    <div class="current-song-details">
+                                    <div class="song-name">Choo-Lo</div>  
+                                        <div class="album-artist">Local Train</div>
+                     </div>
+                    
+                            <div class="add-icon">   
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                         <circle cx="12" cy="12" r="10"></circle>
+                                                <line x1="12" y1="8" x2="12" y2="16"></line>
+                                                     <line x1="8" y1="12" x2="16" y2="12"></line>
+                                     </svg>
+                             </div>
+
+      
+        </div>
+
+
+                     <div class="player">
+                            <div class="player-controls">
+
+                                       <img src="./assets/player_icon1.png" class="player-control-icon player-control-icons" alt="Shuffle">
+                                         <img src="./assets/player_icon2.png" class="player-control-icon player-control-icons" alt="Previous">
+                                             <img src="./assets/player_icon3.png" class="player-control-icon hover-zoom" alt="Play">
+                                                 <img src="./assets/player_icon4.png" class="player-control-icon player-control-icons" alt="Next">
+                                                     <img src="./assets/player_icon5.png" class="player-control-icon player-control-icons" alt="Repeat">
+
+                             </div>
+
+                            <div class="playback-bar">
+                                             <span class="curr-time">00:00</span>
+                                                    <input type="range" min="0" max="100" value="0" step="1" class="progress-bar">
+                                                <span class="tot-time">3:33</span>
+                 
+                             </div>
+                    </div>  
+
+
+                            <div class="control">
+
+                                <div class="control-items">
+                                             
+                                    <img src="./assets/last-icons3.png" class=" last-seven">
+                                     <img src="./assets/last-icons4.png" class=" last-six">
+                                      <img src="./assets/ChatGPT Image Sep 26, 2025, 06_03_46 PM.png" class="iiccons last-five">
+                                       <img src="./assets/ChatGPT Image Sep 26, 2025, 05_53_09 PM.png" class=" last-4">
+                                        <img src="./assets/edited1.png" class="last-three">
+                                                    <input type="range" min="0" max="100" value="0" step="1" class="progress-bar2 ">
+                                            
+                                        <img src="./assets/Gemini_Generated_Image_2.png" class="iiccons last-two">
+                                         <img src="./assets/ChatGPT Image Sep 26, 2025, 05_55_20 PM.png" class="iiccons last-one">  
+
+                                </div>
+                             
+
+                            </div>
+
+
+    </div>
+
+
+    <script>
+        
+        const progressBar = document.querySelector('.progress-bar');
+        function updateProgress() {
+            if (progressBar) {
+                const min = progressBar.min || 0;
+                const max = progressBar.max || 100;
+                const value = progressBar.value; 
+                const percent = ((value - min) / (max - min)) * 100;  
+                progressBar.style.setProperty('--progress-percent', percent + '%');
+            }
+        }
+        
+        if (progressBar) {
+            updateProgress();
+            progressBar.addEventListener('input', updateProgress);
+        }
+    </script>
+
+    
+    <script>
+        
+        const progressBar2 = document.querySelector('.progress-bar2');
+        function updateProgress() {
+            if (progressBar2) {
+                const min = progressBar2.min || 0;
+                const max = progressBar2.max || 100;
+                const value = progressBar2.value; 
+                const percent = ((value - min) / (max - min)) * 100;  
+                progressBar2.style.setProperty('--progress-percent', percent + '%');
+            }
+        }
+        
+        if (progressBar2) {
+            updateProgress();
+            progressBar2.addEventListener('input', updateProgress);
+        }
+    </script>
+</body>
+</html>

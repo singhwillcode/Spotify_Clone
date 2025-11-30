@@ -1,0 +1,717 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    background-color: #000;
+    color: #fff;
+    margin: 0;
+    overflow:hidden;
+ 
+
+}
+
+.main{
+    display: flex;
+    height:100vh;
+    padding: 0.75rem;
+
+
+}
+
+.sidebar{
+    background-color: #000;
+    width: 320px;
+    border-radius: 1rem;  /* 16px */
+    margin: 0.5rem;
+
+}
+
+.main-content{
+    background-color: #121212;
+    flex: 1 ;
+      border-radius: 1rem;  /* 16px */
+      overflow: auto;
+      padding:  0 1.5rem  0 1.5rem;
+}
+
+.music-player{
+    background-color: black;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    height: 72px;
+    padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+.nav{
+    background-color: #121212;
+     border-radius: 1rem;  /* 16px */
+     display: flex;
+     flex-direction:column;
+     justify-content: center;
+     height: 100px ;
+     padding: 0.5rem 0.75rem ;
+     margin-right: 0.6rem;
+} 
+
+.nav-options{
+
+    line-height: 2.5rem;
+    opacity: 0.6;
+    padding: 0.5rem 0.75rem ;
+}
+
+.nav-options:hover{
+    opacity: 10 ;
+}
+
+.nav-options i{
+    font-size: 1.25rem;
+
+
+}
+.nav-options a{
+    font-size: 1rem;
+    margin-left: 1rem;
+}
+
+.library{
+        background-color: #000;
+       border-radius: 1rem;  /* 16px */
+       height: 100%;
+       margin-top: 0.5rem;
+       padding: 0.5rem 0.75rem;
+}
+
+.options{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.lib-option img {
+    height: 1.25rem;
+    width: 1.25rem;
+}
+
+.icons{
+    font-size:1.25rem;
+   
+    display: flex;
+}
+
+.icons i{
+ opacity: 0.65;
+    margin-right:1rem;
+}
+
+.icons i:hover {
+
+    opacity: 2;
+}
+
+.lib-boxes{
+      background-color: #232323;
+       height: 8rem;
+       border-radius: 0.75rem;
+       margin: 0.5rem 0 1.75rem 0 ;/*  top right bottom left */
+       padding: 0.75rem 1rem;
+          
+}
+
+.lib-p1{
+        font-size:1rem;
+        font-weight:500;
+         
+}
+
+.lib-p2{
+        font-size:0.85rem;
+        opacity: 0.9;
+}
+
+.badge{
+    background-color: #fff;
+    border: none;
+    border-radius: 100PX;  
+    padding: 0.25rem 1rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    height: 2rem;
+    width:fit-content;
+}
+
+.badge{
+      display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.badge:hover{
+     transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+}
+
+.badge2{
+      display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.badge2:hover{
+     transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+}
+
+.card{
+      display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.card:hover{
+     transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+}
+
+
+.badge2{
+    background-color: #ffff;
+    border: none;
+    border-radius: 100PX;  
+    padding: 0.25rem 0.5rem;
+    font-weight: 700;
+    margin-top: 0.3rem;
+    height: 2rem;
+    width:fit-content;
+}
+
+.lib2-boxes{
+      background-color: #232323;
+       height: 9rem;
+       border-radius: 0.75rem;
+       margin: 0.5rem 0 1.75rem 0 ;/*  top right bottom left */
+       padding: 0.75rem 1rem;
+          
+}
+
+.sticky-nav{
+    position:sticky;
+    top:0;
+    background-color: #121212;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+   padding: 1rem 0 1rem 0;
+   z-index: 10;
+   /* margin-left: 0.5rem; */
+}
+
+.sticky-nav-options{
+    margin-right: 1rem;
+
+}
+.sticky-nav-options button{
+    margin-right: 1rem;
+    
+}
+
+.dark-inside{
+    background-color: #000;
+    color: #fff;
+    height:2.2rem ;
+}
+
+@media (max-width:1000px) {
+  .main-content .hide { display: none; }
+}
+
+.card{
+    background-color: rgba(40, 38, 38, 0.133);
+    width: 9rem;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-left: 1.5rem;
+    margin-top: 1.5rem;
+    
+}
+
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+       
+}
+.card-img{
+    width: 8rem;
+     border-radius: 1rem;
+     height: 8rem;
+    
+}
+
+.card-titlle{
+    font-weight: 700;
+}
+.card-info{
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.card:hover{
+    opacity: 1;
+    background-color:#232323}
+
+    .card i{
+        margin-right: 0.3rem;
+    }
+
+    .footer{
+        height: 400px   ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .line{
+        height:50%;
+        width: 90%;
+        border-top:1px solid rgb(55, 55, 55);
+        
+    }
+
+        .music-player{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .album{
+            width: 25%;
+
+        }
+
+        .player{
+            width: 50%;
+        }
+
+        .control{
+            width: 25%;
+        }
+
+        .player-control-icon{
+            height: 1rem;
+            margin-right: 2rem;
+        }
+        .player-controls{
+               display: flex;
+            align-items: center;
+             justify-content: center;
+             margin-right: 2rem;
+        }
+   
+        .player-control-icons{
+            opacity: 0.5;
+        }
+
+
+        .player-control-icons:hover{
+            opacity: 1;
+        }
+
+        .playback-bar{
+        display: flex;
+        justify-content: center; 
+        align-items: center;    
+        }
+        .progress-bar{
+
+            width: 70%;
+            appearance: none;
+            background-color: #000;
+            cursor: pointer;
+        }
+        
+        /* important for priogress-bar */
+        .progress-bar::-webkit-slider-runnable-track{
+            background-color: #ddd;
+            border-radius: 100px;
+            height: 0.2rem;
+             /* Use a linear-gradient for the background */
+  background: linear-gradient(to right, #1bd760 var(--progress-percent, 0%), #dddddd var(--progress-percent, 0%));
+  
+  border-radius: 4px; /* Optional: makes the track corners rounded */
+  height: 0.2rem;
+
+        }
+
+        .progress-bar::-webkit-slider-thumb{
+            appearance: none;
+            height: 1rem;
+            width: 1rem;
+            background-color: #1bd760;
+            border-radius: 50%;
+            margin-top: -6px;
+        }
+/* work inside music-player */
+
+ .album{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  }
+
+.Choo-Lo{
+    height: 3.8rem;
+    width: 4rem;
+    font-weight: 700;
+    margin-right: 0.5rem;
+     display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    
+}
+
+.Choo-Lo:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
+
+.song-name{
+    font-size:0.9rem;
+    margin-right: 2rem
+}
+
+.song-name:hover{
+   text-decoration: underline;
+   
+}
+     .current-song-details{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+     }
+
+
+.album-artist{
+    font-size: 0.7rem;
+    opacity: 0.7;
+    margin-right:2rem
+}
+
+.album-artist:hover{
+   opacity: 1;
+     text-decoration: underline;
+}
+    .add-icon{
+        height:-100rem ;
+        width:-100rem ;
+         margin-right: 7rem;
+         opacity: 0.5;
+           display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    }
+
+    .add-icon:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
+
+     .add-icon:hover{
+         opacity: 1;
+    }
+
+
+      .playback-bar2{
+        display: flex;
+        justify-content: center; 
+        align-items: center;    
+        }
+        .progress-bar2{
+
+            width: 25%;
+            appearance: none;
+            background-color: #000;
+            cursor: pointer;
+        }
+        
+        /* important for priogress-bar */
+        .progress-bar2::-webkit-slider-runnable-track{
+            background-color: #ddd;
+            border-radius: 100px;
+            height: 0.1rem;
+             /* Use a linear-gradient for the background */
+  background: linear-gradient(to right, #1bd760 var(--progress-percent, 0%), #dddddd var(--progress-percent, 0%));
+  
+  border-radius: 4px; /* Optional: makes the track corners rounded */
+  height: 0.2rem;
+
+        }
+
+        .progress-bar2::-webkit-slider-thumb{
+            appearance: none;
+            height: 0.5rem;
+            width: 0.5rem;
+            background-color: #1bd760;
+            border-radius: 50%;
+            margin-top: -3px;
+        }
+
+
+
+    .control-items{
+       display: flex;
+        justify-content: center; 
+        align-items: center;   
+    }
+
+
+  /* things i did to make teh 3rd image act like button */
+  .hover-zoom{
+    height: 2rem;
+    width: 2rem;
+  display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden;         
+}
+
+.hover-zoom:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+}
+ /* the end */
+
+ .iiccons{
+    height: 1rem;
+    width: 1rem;
+    margin-right: 0.5rem;
+ }
+
+ .last-one{
+    height: 1.4rem;
+    width: 1.3em;
+    /* margin-left: 3px; */
+    
+ }
+
+ .last-two{
+    height: 1.4rem;
+    width: 1.5em;
+    margin-left: 5px;
+ }
+
+ .last-three{
+    height: 3rem;
+    width: 2.5rem;
+ }
+ .last-4{
+     height: 1.5rem;
+    width: 1.5rem;
+ }
+
+  .last-five{
+        height: 1.2rem;
+    width: 1.2rem;
+  }
+
+  .last-six{
+   height: 1.5rem;
+    width: 1.4rem;
+    margin-right: 0.5rem;
+  }
+
+  .last-seven{
+    height: 2rem;
+    width: 1.9rem;
+       margin-right: 0.3rem;
+  }
+
+   .last-one{
+    
+           display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    }
+
+    
+
+    .last-one:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
+
+  .last-two{
+    
+           display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    }
+
+    .last-two:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
+
+  .last-three{
+    
+           display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    }
+
+    .last-three:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
+
+  .last-4{
+    
+           display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    }
+
+    .last-4:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
+
+.last-five{
+    
+           display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    }
+
+    .last-five:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
+
+.last-six{
+    
+           display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    }
+
+    .last-six:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
+
+.last-seven{
+    
+           display: inline-block;                  
+  transition: transform 180ms ease, 
+              filter 180ms ease;
+  will-change: transform;
+  backface-visibility: hidden; 
+    }
+
+    .last-seven:hover{
+  transform: scale(1.08);                
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.25)); 
+}
+.hover-zoom:active{ transform: scale(1.04); }
+
+@media (prefers-reduced-motion: reduce){
+  .hover-zoom{ transition: none; }
+
+}
